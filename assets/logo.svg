@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE8A3"/>
+      <stop offset="100%" stop-color="#D9A441"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="120" rx="22" fill="#171329"/>
+  <path d="M48 26 L57 48 L80 57 L57 66 L48 89 L39 66 L16 57 L39 48Z"
+        fill="url(#gold)"/>
+  <text x="98" y="65" fill="#FFF8E9" font-size="39"
+        font-family="Georgia,serif" font-weight="bold">Wishify</text>
+  <text x="101" y="91" fill="#E8C477" font-size="16"
+        font-family="Arial,sans-serif" letter-spacing="5">2027</text>
+</svg>
